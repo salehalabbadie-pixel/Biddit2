@@ -11,7 +11,7 @@
 //   `aiBasis: "Expertenpanel HSG"`; the others keep their value as "Expertenschätzung".
 import fs from "node:fs";
 import { pathToFileURL } from "node:url";
-import { SKILL_MAP, ROLE_MAP, NEW_ROLES, ALWAYS_ESSENTIAL, LABELS } from "./mapping.mjs";
+import { SKILL_MAP, ROLE_MAP, NEW_ROLES, ALWAYS_ESSENTIAL, LABELS, ESCO_VERSION } from "./mapping.mjs";
 
 const [sourcePath, occDir, corePath, targetPath, aiResultsPath] = process.argv.slice(2);
 const { SKILLS, ROLES } = await import(pathToFileURL(sourcePath).href);
@@ -104,7 +104,7 @@ const out = `/**
  * Skill keys are the readable \`escoUri\` values used in the semester skill files.
  * Labels follow the terminology of the HSG course fact sheets. \`esco\` marks
  * whether the skill is "ESCO-konzipiert" (URI + German ESCO label of the matching
- * ESCO v1.2 concept) or has "Kein eindeutiges ESCO-Konzept" (nearest concept, if any).
+ * ESCO ${ESCO_VERSION} concept) or has "Kein eindeutiges ESCO-Konzept" (nearest concept, if any).
  * \`aiAutomation\` is the share (0–100) of the skill that AI can automate today;
  * it is maintained here per skill, not re-estimated on every extraction run.${
    ai

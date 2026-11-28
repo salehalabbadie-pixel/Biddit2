@@ -61,8 +61,7 @@
       "fit": "exact",
       "variants": [
         "think analytically",
-        "use logical reasoning",
-        "evaluate information"
+        "critically evaluate information and its sources"
       ]
     },
     "customer-needs": {
@@ -92,10 +91,10 @@
     },
     "business-models": {
       "core": [
-        "business model",
+        "analyse business model",
         "3c1cbc5e-2220-4f45-bcc8-3d52c8c9cae0"
       ],
-      "fit": "exact",
+      "fit": "close",
       "variants": [
         "develop business plans",
         "develop revenue generation strategies"
@@ -153,7 +152,7 @@
     "programming": {
       "core": [
         "computer programming",
-        null
+        "21d2f96d-35f7-4e3f-9745-c533d2dd6e97"
       ],
       "fit": "exact",
       "variants": [
@@ -194,7 +193,7 @@
       "fit": "exact",
       "variants": [
         "Agile development",
-        "Lean project management"
+        "lean project management"
       ]
     },
     "supply-chain-management": {
@@ -216,7 +215,7 @@
       ],
       "fit": "approx",
       "variants": [
-        "promote sustainable management",
+        "advise on sustainable management policies",
         "promote sustainability"
       ]
     },
@@ -244,7 +243,7 @@
     },
     "design-thinking": {
       "core": [
-        "utilise methodologies for user centered design",
+        "use methodologies for user-centered design",
         "7364cc39-b9c0-449f-9416-57723e2fd9c4"
       ],
       "fit": "approx",
@@ -322,13 +321,13 @@
       "variants": [
         "ethics",
         "monitor social impact",
-        "advise on social responsibility and sustainability matters"
+        "advise on corporate social responsibility"
       ]
     },
     "stakeholder-management": {
       "core": [
-        "maintain relationships with stakeholders",
-        "999286f1-22d9-4950-9422-89bd45265a5f"
+        "manage relationships with stakeholders",
+        "1af2db15-2af9-44dd-9639-bf1fc69d4c34"
       ],
       "fit": "exact",
       "variants": [
@@ -337,7 +336,7 @@
     },
     "academic-writing": {
       "core": [
-        "write scientific papers",
+        "write scientific publications",
         "c3c2420c-ce9a-4371-8eed-1db479c3a562"
       ],
       "fit": "exact",
@@ -441,7 +440,7 @@
       "fit": "close",
       "variants": [
         "software architecture models",
-        "SaaS (service-oriented modelling)"
+        "service-oriented modelling"
       ]
     },
     "entrepreneurship": {
@@ -741,7 +740,17 @@
           "current": "-",
           "esco": "essential",
           "evidence": [
+            "perform project management",
             "project management"
+          ]
+        },
+        {
+          "skill": "academic-writing",
+          "current": "-",
+          "esco": "optional",
+          "evidence": [
+            "write scientific publications",
+            "publish academic research"
           ]
         },
         {
@@ -779,7 +788,7 @@
         }
       ],
       "agree": 2,
-      "total": 21
+      "total": 22
     },
     {
       "role": "strategy-consultant",
@@ -912,6 +921,14 @@
           ]
         },
         {
+          "skill": "change-management",
+          "current": "-",
+          "esco": "essential",
+          "evidence": [
+            "apply change management"
+          ]
+        },
+        {
           "skill": "process-management",
           "current": "-",
           "esco": "essential",
@@ -930,7 +947,7 @@
         }
       ],
       "agree": 2,
-      "total": 18
+      "total": 19
     },
     {
       "role": "product-owner",
@@ -1062,6 +1079,14 @@
           ]
         },
         {
+          "skill": "digital-transformation",
+          "current": "-",
+          "esco": "essential",
+          "evidence": [
+            "define technology strategy"
+          ]
+        },
+        {
           "skill": "business-it-alignment",
           "current": "-",
           "esco": "essential",
@@ -1082,7 +1107,7 @@
           "current": "-",
           "esco": "optional",
           "evidence": [
-            "SaaS (service-oriented modelling)"
+            "service-oriented modelling"
           ]
         },
         {
@@ -1103,27 +1128,29 @@
         }
       ],
       "agree": 2,
-      "total": 21
+      "total": 22
     },
     {
       "role": "risk-analyst",
       "label": "Risk & Decision Analyst",
       "occupations": [
         {
-          "title": "financial risk analyst",
-          "code": "2413.1.1",
+          "title": "financial risk manager",
+          "code": "2412.5",
           "uri": "http://data.europa.eu/esco/occupation/7a6ca615-a2bc-499d-8288-d186ce2594ea",
-          "de": "Financial Risk Analyst/Financial Risk Analystin"
+          "de": "Finanzrisikomanager/Finanzrisikomanagerin"
         }
       ],
-      "fit": "exact",
-      "note": "financial risk analyst (2413.1.1)",
+      "fit": "close",
+      "note": "financial risk manager (2412.5); in v1.0.9 the same concept was financial risk analyst (2413.1.1), v1.2.1 has no analyst occupation",
       "rows": [
         {
           "skill": "decision-making",
           "current": "essential",
-          "esco": "-",
-          "evidence": []
+          "esco": "essential",
+          "evidence": [
+            "make strategic business decisions"
+          ]
         },
         {
           "skill": "critical-thinking",
@@ -1137,8 +1164,7 @@
           "esco": "optional",
           "evidence": [
             "perform data analysis",
-            "apply statistical analysis techniques",
-            "inspect data"
+            "apply statistical analysis techniques"
           ]
         },
         {
@@ -1149,6 +1175,7 @@
             "assessment of risks and threats",
             "risk management",
             "analyse financial risk",
+            "assess risk factors",
             "advise on risk management"
           ]
         },
@@ -1157,7 +1184,8 @@
           "current": "optional",
           "esco": "essential",
           "evidence": [
-            "financial forecasting"
+            "financial forecasting",
+            "create a financial plan"
           ]
         },
         {
@@ -1171,6 +1199,15 @@
           "current": "optional",
           "esco": "-",
           "evidence": []
+        },
+        {
+          "skill": "context-analysis",
+          "current": "-",
+          "esco": "essential",
+          "evidence": [
+            "analyse external factors of companies",
+            "analyse internal factors of companies"
+          ]
         },
         {
           "skill": "problem-solving",
@@ -1187,10 +1224,18 @@
           "evidence": [
             "negotiate sales contracts"
           ]
+        },
+        {
+          "skill": "business-development",
+          "current": "-",
+          "esco": "essential",
+          "evidence": [
+            "strive for company growth"
+          ]
         }
       ],
-      "agree": 1,
-      "total": 9
+      "agree": 2,
+      "total": 11
     },
     {
       "role": "sustainable-supply-chain-manager",
@@ -1198,13 +1243,13 @@
       "occupations": [
         {
           "title": "supply chain manager",
-          "code": "1324.3.4",
+          "code": "1324.8",
           "uri": "http://data.europa.eu/esco/occupation/aacc3918-b5d3-484b-9480-5d29aa550d74",
           "de": "Supply-Chain-Manager/Supply-Chain-Managerin"
         }
       ],
       "fit": "exact",
-      "note": "supply chain manager (1324.3.4)",
+      "note": "supply chain manager (1324.8)",
       "rows": [
         {
           "skill": "supply-chain-management",
@@ -1222,7 +1267,7 @@
           "current": "essential",
           "esco": "optional",
           "evidence": [
-            "promote sustainable management"
+            "advise on sustainable management policies"
           ]
         },
         {
@@ -1303,6 +1348,14 @@
           ]
         },
         {
+          "skill": "product-management",
+          "current": "-",
+          "esco": "essential",
+          "evidence": [
+            "product life-cycle"
+          ]
+        },
+        {
           "skill": "strategic-thinking",
           "current": "-",
           "esco": "optional",
@@ -1371,7 +1424,7 @@
         }
       ],
       "agree": 2,
-      "total": 19
+      "total": 20
     },
     {
       "role": "ai-product-designer",
@@ -1543,7 +1596,7 @@
           "evidence": [
             "corporate social responsibility",
             "monitor social impact",
-            "advise on social responsibility and sustainability matters"
+            "advise on corporate social responsibility"
           ]
         },
         {
@@ -1600,6 +1653,14 @@
           ]
         },
         {
+          "skill": "qualitative-research",
+          "current": "-",
+          "esco": "essential",
+          "evidence": [
+            "conduct qualitative research"
+          ]
+        },
+        {
           "skill": "project-management",
           "current": "-",
           "esco": "optional",
@@ -1625,7 +1686,7 @@
         }
       ],
       "agree": 1,
-      "total": 12
+      "total": 13
     },
     {
       "role": "business-development-manager",
@@ -1766,19 +1827,21 @@
       "occupations": [
         {
           "title": "ICT business analysis manager",
-          "code": "2511.7",
+          "code": "2511.8",
           "uri": "http://data.europa.eu/esco/occupation/4b3201cb-ffc5-4f61-9fc3-5c0f0038fa5f",
           "de": "Leiter Businessanalyse (IKT)/Leiterin Businessanalyse (IKT)"
         }
       ],
       "fit": "close",
-      "note": "ICT business analysis manager (2511.7); ESCO has no digital transformation manager",
+      "note": "ICT business analysis manager (2511.8); ESCO has no digital transformation manager",
       "rows": [
         {
           "skill": "digital-transformation",
           "current": "essential",
-          "esco": "-",
-          "evidence": []
+          "esco": "essential",
+          "evidence": [
+            "define technology strategy"
+          ]
         },
         {
           "skill": "low-code-development",
@@ -1890,7 +1953,7 @@
           ]
         }
       ],
-      "agree": 2,
+      "agree": 3,
       "total": 16
     },
     {
@@ -1930,8 +1993,9 @@
           "current": "essential",
           "esco": "essential",
           "evidence": [
-            "write scientific papers",
-            "write research proposals"
+            "write scientific publications",
+            "write research proposals",
+            "publish academic research"
           ]
         },
         {
@@ -1960,10 +2024,18 @@
           "current": "optional",
           "esco": "-",
           "evidence": []
+        },
+        {
+          "skill": "project-management",
+          "current": "-",
+          "esco": "essential",
+          "evidence": [
+            "perform project management"
+          ]
         }
       ],
       "agree": 3,
-      "total": 7
+      "total": 8
     },
     {
       "role": "business-analyst",
@@ -1971,13 +2043,13 @@
       "occupations": [
         {
           "title": "ICT business analyst",
-          "code": "2511.8",
+          "code": "2511.9",
           "uri": "http://data.europa.eu/esco/occupation/fe0fa514-b48d-4a53-9757-a283c0baacf0",
           "de": "IT-Business-Analyst"
         }
       ],
       "fit": "exact",
-      "note": "ICT business analyst (2511.8)",
+      "note": "ICT business analyst (2511.9)",
       "rows": [
         {
           "skill": "business-it-alignment",
@@ -2190,13 +2262,13 @@
       "occupations": [
         {
           "title": "data analyst",
-          "code": "2511.2",
+          "code": "2511.3",
           "uri": "http://data.europa.eu/esco/occupation/d3edb8f8-3a06-47a0-8fb9-9b212c006aa2",
           "de": "Datenanalytiker/Datenanalytikerin"
         }
       ],
       "fit": "exact",
-      "note": "data analyst (2511.2)",
+      "note": "data analyst (2511.3)",
       "rows": [
         {
           "skill": "digital-analytics",
@@ -2275,13 +2347,13 @@
       "occupations": [
         {
           "title": "logistics analyst",
-          "code": "2141.6",
+          "code": "2421.5",
           "uri": "http://data.europa.eu/esco/occupation/51cd3a7a-eae6-4dc6-9f24-179d7ec6d230",
           "de": "Logistik-Analyst/Logistik-Analystin"
         }
       ],
       "fit": "exact",
-      "note": "logistics analyst (2141.6)",
+      "note": "logistics analyst (2421.5)",
       "rows": [
         {
           "skill": "operations-planning",
@@ -2332,11 +2404,11 @@
           "evidence": []
         },
         {
-          "skill": "critical-thinking",
+          "skill": "change-management",
           "current": "-",
-          "esco": "optional",
+          "esco": "essential",
           "evidence": [
-            "think analytically"
+            "apply change management"
           ]
         },
         {
@@ -2357,7 +2429,7 @@
       "occupations": [
         {
           "title": "user experience analyst",
-          "code": "2511.18",
+          "code": "2511.19",
           "uri": "http://data.europa.eu/esco/occupation/faed411a-f920-4100-86a8-b877928b429c",
           "de": "User Experience Analyst"
         },
@@ -2369,7 +2441,7 @@
         }
       ],
       "fit": "exact",
-      "note": "user experience analyst (2511.18) + user interface designer (2513.3)",
+      "note": "user experience analyst (2511.19) + user interface designer (2513.3)",
       "rows": [
         {
           "skill": "ux-design",
@@ -2415,7 +2487,7 @@
           "current": "optional",
           "esco": "essential",
           "evidence": [
-            "utilise methodologies for user centered design",
+            "use methodologies for user-centered design",
             "develop creative ideas"
           ]
         },
@@ -2476,7 +2548,7 @@
           "evidence": [
             "Agile project management",
             "Agile development",
-            "Lean project management"
+            "lean project management"
           ]
         },
         {

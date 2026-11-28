@@ -1,15 +1,17 @@
 {
   "decision-making": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "make decisions",
     "uri": "http://data.europa.eu/esco/skill/d62d2b4c-a6f8-439e-8a1b-4f29ab5f2c47",
     "de": "Entscheidungen treffen",
     "type": "skill",
     "reuse": "transversal skills and competences",
-    "group": "making decisions"
+    "group": "taking a proactive approach"
   },
   "context-analysis": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "analyse the context of an organisation",
     "uri": "http://data.europa.eu/esco/skill/9714735d-6f60-440b-bdbc-aaf45ebcbe78",
     "de": "IuK-Kontext einer Organisation analysieren",
@@ -19,6 +21,7 @@
   },
   "problem-solving": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "create solutions to problems",
     "uri": "http://data.europa.eu/esco/skill/03b9b491-fc9b-4868-914a-bf7cd47b5041",
     "de": "Problemlösungen finden",
@@ -28,6 +31,7 @@
   },
   "presenting": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "give live presentation",
     "uri": "http://data.europa.eu/esco/skill/c55caed2-de9e-4a25-819e-a0b0e83fba1b",
     "de": "Live-Präsentation geben",
@@ -37,6 +41,7 @@
   },
   "team-leadership": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "lead a team",
     "uri": "http://data.europa.eu/esco/skill/1f1d2ff8-c4c1-45cc-9812-6a7ee84a73cb",
     "de": "ein Team führen",
@@ -46,6 +51,7 @@
   },
   "critical-thinking": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "address problems critically",
     "uri": "http://data.europa.eu/esco/skill/b9f16465-56a9-426b-a047-0f9f1f95ec92",
     "de": "sich kritisch mit Problemen auseinandersetzen",
@@ -55,6 +61,7 @@
   },
   "customer-needs": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "identify customer's needs",
     "uri": "http://data.europa.eu/esco/skill/68698869-c13c-4563-adc7-118b7644f45d",
     "de": "Kundenbedürfnisse feststellen",
@@ -64,6 +71,7 @@
   },
   "negotiating": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "negotiate with stakeholders",
     "uri": "http://data.europa.eu/esco/skill/87de6e49-ca1c-42a4-8751-5ff0b991966b",
     "de": "mit Interessenträgern verhandeln",
@@ -72,16 +80,18 @@
     "group": "negotiating and managing contracts and agreements"
   },
   "business-models": {
-    "fit": "exact",
-    "title": "business model",
+    "fit": "close",
+    "escoVersion": "v1.2.1",
+    "title": "analyse business model",
     "uri": "http://data.europa.eu/esco/skill/3c1cbc5e-2220-4f45-bcc8-3d52c8c9cae0",
-    "de": "Geschäftsmodell",
-    "type": "knowledge",
-    "reuse": "occupation specific skills and competences",
-    "group": "management and administration"
+    "de": "Geschäftsmodelle analysieren",
+    "type": "skill",
+    "reuse": "cross-sector skills and competences",
+    "group": "analysing business operations"
   },
   "prototyping": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "design prototypes",
     "uri": "http://data.europa.eu/esco/skill/bacbfc27-4b5d-47de-8bfd-af5fa27562a2",
     "de": "Prototyp entwerfen",
@@ -91,24 +101,27 @@
   },
   "data-analysis": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "perform data analysis",
     "uri": "http://data.europa.eu/esco/skill/2b92a5b2-6758-4ee3-9fb4-b6387a55cc8f",
     "de": "Datenanalyse durchführen",
     "type": "skill",
     "reuse": "cross-sector skills and competences",
-    "group": "managing and analysing digital data"
+    "group": "managing, gathering and storing digital data"
   },
   "market-research": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "perform market research",
     "uri": "http://data.europa.eu/esco/skill/fe39d4db-4cb5-4299-bb9f-896c8fd6ab13",
     "de": "Marktforschung durchführen",
     "type": "skill",
     "reuse": "cross-sector skills and competences",
-    "group": "conducting investigations"
+    "group": "conducting academic or market research"
   },
   "financial-modelling": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "financial forecasting",
     "uri": "http://data.europa.eu/esco/skill/4b2db903-cd8e-48ce-97fb-a92db4def54e",
     "de": "Finanzprognose",
@@ -118,24 +131,27 @@
   },
   "programming": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "computer programming",
     "uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
     "de": "Computerprogrammierung",
     "type": "knowledge",
-    "reuse": "transversal skills and competences",
+    "reuse": "cross-sector skills and competences",
     "group": "software and applications development and analysis"
   },
   "product-management": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "plan product management",
     "uri": "http://data.europa.eu/esco/skill/29fb886c-6be0-4e93-9ea1-232881f2092a",
     "de": "Produktmanagement planen",
     "type": "skill",
     "reuse": "cross-sector skills and competences",
-    "group": "planning and scheduling events and activities"
+    "group": "planning production processes"
   },
   "supplier-management": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "supplier management",
     "uri": "http://data.europa.eu/esco/skill/fe1ec582-d63b-466c-9149-e7fc4fe93e22",
     "de": "Lieferantenmanagement",
@@ -145,6 +161,7 @@
   },
   "agile-project-management": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "Agile project management",
     "uri": "http://data.europa.eu/esco/skill/0a9acb6b-1139-4be9-b431-3a80a959f2f4",
     "de": "agiles Projektmanagement",
@@ -154,6 +171,7 @@
   },
   "supply-chain-management": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "supply chain management",
     "uri": "http://data.europa.eu/esco/skill/f929c89e-c363-4132-a918-e021d57b307c",
     "de": "Lieferkettenmanagement",
@@ -163,6 +181,7 @@
   },
   "circular-economy": {
     "fit": "approx",
+    "escoVersion": "v1.2.1",
     "title": "assess the life cycle of resources",
     "uri": "http://data.europa.eu/esco/skill/4e87c852-602a-4a0e-b8d8-20709ce14ac5",
     "de": "den Lebenszyklus von Ressourcen bewerten",
@@ -172,6 +191,7 @@
   },
   "innovation-management": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "innovation processes",
     "uri": "http://data.europa.eu/esco/skill/2fb8480e-de3c-462b-b169-e8bbb344da68",
     "de": "Innovationsprozesse",
@@ -181,6 +201,7 @@
   },
   "human-behaviour": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "apply knowledge of human behaviour",
     "uri": "http://data.europa.eu/esco/skill/a0e23745-6ba4-45e2-9510-df6e71ed1230",
     "de": "Kenntnisse über das menschliche Verhalten anwenden",
@@ -190,7 +211,8 @@
   },
   "design-thinking": {
     "fit": "approx",
-    "title": "utilise methodologies for user centered design",
+    "escoVersion": "v1.2.1",
+    "title": "use methodologies for user-centered design",
     "uri": "http://data.europa.eu/esco/skill/7364cc39-b9c0-449f-9416-57723e2fd9c4",
     "de": "Methodik für nutzerorientierte Gestaltung anwenden",
     "type": "skill",
@@ -199,6 +221,7 @@
   },
   "ai-solutions": {
     "fit": "close",
+    "escoVersion": "v1.2.1",
     "title": "principles of artificial intelligence",
     "uri": "http://data.europa.eu/esco/skill/e465a154-93f7-4973-9ce1-31659fe16dd2",
     "de": "Grundlagen der künstlichen Intelligenz",
@@ -208,6 +231,7 @@
   },
   "healthcare-management": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "manage operations in healthcare institutions",
     "uri": "http://data.europa.eu/esco/skill/7d77f9d8-4f9e-4b8f-aa93-bcc1c8ac2173",
     "de": "Betrieb in Gesundheitsdiensteinrichtung verwalten",
@@ -217,6 +241,7 @@
   },
   "strategic-thinking": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "apply strategic thinking",
     "uri": "http://data.europa.eu/esco/skill/6c870993-9341-438b-91c0-c7fe4f96d8f5",
     "de": "strategisch denken",
@@ -226,24 +251,27 @@
   },
   "qualitative-research": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "conduct qualitative research",
     "uri": "http://data.europa.eu/esco/skill/fa465db3-56e8-4b5d-a781-e2a313a4ed2d",
     "de": "qualitative Forschung betreiben",
     "type": "skill",
     "reuse": "cross-sector skills and competences",
-    "group": "gathering information from physical or electronic sources"
+    "group": "conducting academic or market research"
   },
   "project-management": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "perform project management",
     "uri": "http://data.europa.eu/esco/skill/cd5efa8c-e44d-4cbc-91c6-796018dbed68",
     "de": "Projekte managen",
     "type": "skill",
     "reuse": "cross-sector skills and competences",
-    "group": "directing operational activities"
+    "group": "directing, supervising and coordinating projects"
   },
   "responsible-innovation": {
     "fit": "approx",
+    "escoVersion": "v1.2.1",
     "title": "corporate social responsibility",
     "uri": "http://data.europa.eu/esco/skill/66db424f-2abe-420d-8e5b-186607266b61",
     "de": "gesellschaftliche Verantwortung von Unternehmen",
@@ -253,24 +281,27 @@
   },
   "stakeholder-management": {
     "fit": "exact",
-    "title": "maintain relationships with stakeholders",
-    "uri": "http://data.europa.eu/esco/skill/999286f1-22d9-4950-9422-89bd45265a5f",
-    "de": "Verbindung zu Interessengruppen aufrechterhalten",
+    "escoVersion": "v1.2.1",
+    "title": "manage relationships with stakeholders",
+    "uri": "http://data.europa.eu/esco/skill/1af2db15-2af9-44dd-9639-bf1fc69d4c34",
+    "de": "Beziehungen mit Interessenträgern aufrechterhalten",
     "type": "skill",
     "reuse": "cross-sector skills and competences",
-    "group": "coordinating activities with others"
+    "group": "collaborating and liaising"
   },
   "academic-writing": {
     "fit": "exact",
-    "title": "write scientific papers",
+    "escoVersion": "v1.2.1",
+    "title": "write scientific publications",
     "uri": "http://data.europa.eu/esco/skill/c3c2420c-ce9a-4371-8eed-1db479c3a562",
-    "de": "wissenschaftliche Arbeiten schreiben",
+    "de": "wissenschaftliche Veröffentlichungen verfassen",
     "type": "skill",
     "reuse": "cross-sector skills and competences",
     "group": "technical or academic writing"
   },
   "business-development": {
     "fit": "close",
+    "escoVersion": "v1.2.1",
     "title": "identify new business opportunities",
     "uri": "http://data.europa.eu/esco/skill/d207a30b-2f80-4138-9b77-f88d549b8768",
     "de": "neue Geschäftsgelegenheiten ermitteln",
@@ -283,6 +314,7 @@
   },
   "low-code-development": {
     "fit": "approx",
+    "escoVersion": "v1.2.1",
     "title": "Rapid application development",
     "uri": "http://data.europa.eu/esco/skill/96eb286a-58b7-45ff-a916-5578d0b79b8c",
     "de": "Rapid Application Development",
@@ -292,6 +324,7 @@
   },
   "digital-transformation": {
     "fit": "approx",
+    "escoVersion": "v1.2.1",
     "title": "keep up with digital transformation of industrial processes",
     "uri": "http://data.europa.eu/esco/skill/0458f6a0-cb54-4ff5-a543-b2c5354e17c0",
     "de": "beim digitalen Wandel industrieller Prozesse auf dem neuesten Stand sein",
@@ -301,6 +334,7 @@
   },
   "research-design": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "scientific research methodology",
     "uri": "http://data.europa.eu/esco/skill/ed3f3dba-3a35-4ed5-b113-67f4d10ef4c8",
     "de": "wissenschaftliche Forschung",
@@ -310,6 +344,7 @@
   },
   "business-it-alignment": {
     "fit": "close",
+    "escoVersion": "v1.2.1",
     "title": "business ICT systems",
     "uri": "http://data.europa.eu/esco/skill/ccdbd9bb-4faf-403c-a968-e8bf487f8a53",
     "de": "betriebliche IKT-Systeme",
@@ -319,6 +354,7 @@
   },
   "change-management": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "apply change management",
     "uri": "http://data.europa.eu/esco/skill/3c03ee71-4a23-448f-b79e-81fd75d27dca",
     "de": "Änderungsmanagement anwenden",
@@ -328,6 +364,7 @@
   },
   "process-management": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "business process modelling",
     "uri": "http://data.europa.eu/esco/skill/98301d4a-2cc3-439d-8d7f-0b6ac76302bb",
     "de": "Geschäftsprozessmodellierung",
@@ -337,6 +374,7 @@
   },
   "cloud-architecture": {
     "fit": "close",
+    "escoVersion": "v1.2.1",
     "title": "cloud technologies",
     "uri": "http://data.europa.eu/esco/skill/bd14968e-e409-45af-b362-3495ed7b10e0",
     "de": "Cloud-Technologien",
@@ -346,15 +384,17 @@
   },
   "entrepreneurship": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "entrepreneurship",
     "uri": "http://data.europa.eu/esco/skill/658605f2-1c95-49f0-bd98-0af7b15ad0b0",
     "de": "Unternehmertum",
     "type": "knowledge",
-    "reuse": "transversal skills and competences",
+    "reuse": "cross-sector skills and competences",
     "group": "management and administration"
   },
   "venture-financing": {
     "fit": "close",
+    "escoVersion": "v1.2.1",
     "title": "funding methods",
     "uri": "http://data.europa.eu/esco/skill/3556c075-eee0-4549-b730-48ae70cb5af9",
     "de": "Methoden der Mittelbeschaffung",
@@ -364,6 +404,7 @@
   },
   "digital-analytics": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "web analytics",
     "uri": "http://data.europa.eu/esco/skill/1605025e-a179-421f-8f35-5b07d182a6b2",
     "de": "Web-Analyse",
@@ -373,6 +414,7 @@
   },
   "digital-marketing": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "digital marketing techniques",
     "uri": "http://data.europa.eu/esco/skill/43dfbe7f-9e10-4871-b171-e5076737b4cf",
     "de": "digitale Vermarktungsmethoden",
@@ -382,6 +424,7 @@
   },
   "operations-planning": {
     "fit": "close",
+    "escoVersion": "v1.2.1",
     "title": "forecast products' demand",
     "uri": "http://data.europa.eu/esco/skill/68e73bf6-2838-4705-86f4-e4bda4ac8a6f",
     "de": "Prognose für Produktnachfrage erstellen",
@@ -391,15 +434,17 @@
   },
   "erp-systems": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "manage standard enterprise resource planning system",
     "uri": "http://data.europa.eu/esco/skill/f0393af3-bcd9-41af-a36e-0cfb83b60081",
     "de": "Standard-Warenwirtschaftssystem verwalten",
     "type": "skill",
     "reuse": "sector specific skills and competences",
-    "group": "managing and analysing digital data"
+    "group": "managing, gathering and storing digital data"
   },
   "ux-design": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "design user interface",
     "uri": "http://data.europa.eu/esco/skill/fd33c66c-70c4-40e6-b87c-5495bd3bf26e",
     "de": "Benutzerschnittstelle konzipieren",
@@ -409,18 +454,20 @@
   },
   "usability-evaluation": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "measure software usability",
     "uri": "http://data.europa.eu/esco/skill/be0ff6d8-5e61-4021-9c89-e40cf0b75cc6",
     "de": "Software-Gebrauchstauglichkeit messen",
     "type": "skill",
     "reuse": "sector specific skills and competences",
-    "group": "monitoring, inspecting and testing equipment, systems and products"
+    "group": "installing wooden and metal components"
   },
   "experimentation": {
     "fit": "none"
   },
   "investment-analysis": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "investment analysis",
     "uri": "http://data.europa.eu/esco/skill/bf12b461-1c53-4d81-a395-8ba77f7483c4",
     "de": "Investmentanalyse",
@@ -433,6 +480,7 @@
   },
   "enterprise-architecture": {
     "fit": "close",
+    "escoVersion": "v1.2.1",
     "title": "ICT architectural frameworks",
     "uri": "http://data.europa.eu/esco/skill/c453cf81-6197-428e-84c6-70c773b63f27",
     "de": "IKT-Architekturrahmen",
@@ -442,15 +490,17 @@
   },
   "requirements-engineering": {
     "fit": "close",
+    "escoVersion": "v1.2.1",
     "title": "define technical requirements",
     "uri": "http://data.europa.eu/esco/skill/d9e5349e-8791-49c2-8ba4-839fdd1606c2",
-    "de": "technische Anforderungen definieren",
+    "de": "Technische Anforderungen definieren",
     "type": "skill",
     "reuse": "cross-sector skills and competences",
     "group": "developing operational policies and procedures"
   },
   "risk-analysis": {
     "fit": "exact",
+    "escoVersion": "v1.2.1",
     "title": "perform risk analysis",
     "uri": "http://data.europa.eu/esco/skill/1dd23dba-dd00-45ab-abf4-642902538317",
     "de": "Risikoanalyse durchführen",

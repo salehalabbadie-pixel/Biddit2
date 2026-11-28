@@ -1,5 +1,6 @@
 
-## Innovation Manager  ->  research and development manager  [close]  Übereinstimmung 2/21
+## Innovation Manager  ->  research and development manager  [close]  Übereinstimmung 2/22
+  ≠ academic-writing           heute: -         ESCO: optional  write scientific publications; publish academic research
   ≠ business-development       heute: -         ESCO: essential identify new business opportunities
   ≠ business-models            heute: essential ESCO: -         
     context-analysis           heute: essential ESCO: essential analyse external factors of companies; analyse internal factors of companies
@@ -13,7 +14,7 @@
   ≠ presenting                 heute: optional  ESCO: essential report analysis results
   ≠ problem-solving            heute: essential ESCO: -         
   ≠ product-management         heute: -         ESCO: optional  plan product management
-  ≠ project-management         heute: -         ESCO: essential project management
+  ≠ project-management         heute: -         ESCO: essential perform project management; project management
   ≠ prototyping                heute: optional  ESCO: -         
   ≠ qualitative-research       heute: -         ESCO: optional  conduct research interview; interview people
   ≠ research-design            heute: -         ESCO: optional  apply scientific methods
@@ -22,11 +23,12 @@
   ≠ team-leadership            heute: -         ESCO: essential manage staff
   ≠ venture-financing          heute: -         ESCO: optional  funding methods
 
-## Junior Consultant Strategie  ->  business consultant  [exact]  Übereinstimmung 2/18
+## Junior Consultant Strategie  ->  business consultant  [exact]  Übereinstimmung 2/19
   ≠ academic-writing           heute: optional  ESCO: -         
   ≠ business-development       heute: -         ESCO: essential align efforts towards business development
   ≠ business-it-alignment      heute: -         ESCO: essential analyse business requirements
   ≠ business-models            heute: optional  ESCO: -         
+  ≠ change-management          heute: -         ESCO: essential apply change management
     context-analysis           heute: essential ESCO: essential analyse the context of an organisation; analyse external factors of companies; analyse internal factors of companies
   ≠ data-analysis              heute: optional  ESCO: -         
   ≠ decision-making            heute: -         ESCO: essential make strategic business decisions
@@ -42,13 +44,14 @@
     strategic-thinking         heute: essential ESCO: essential strategic planning
   ≠ team-leadership            heute: optional  ESCO: -         
 
-## Product Owner  ->  ICT product manager  [close]  Übereinstimmung 2/21
+## Product Owner  ->  ICT product manager  [close]  Übereinstimmung 2/22
     agile-project-management   heute: optional  ESCO: optional  Agile development
   ≠ business-it-alignment      heute: -         ESCO: essential conduct impact evaluation of ICT processes on business
-  ≠ cloud-architecture         heute: -         ESCO: optional  SaaS (service-oriented modelling)
+  ≠ cloud-architecture         heute: -         ESCO: optional  service-oriented modelling
   ≠ critical-thinking          heute: optional  ESCO: -         
   ≠ customer-needs             heute: essential ESCO: -         
   ≠ digital-analytics          heute: -         ESCO: optional  perform online data analysis
+  ≠ digital-transformation     heute: -         ESCO: essential define technology strategy
   ≠ experimentation            heute: optional  ESCO: -         
   ≠ innovation-management      heute: -         ESCO: optional  innovation processes
   ≠ low-code-development       heute: -         ESCO: optional  Rapid application development
@@ -65,21 +68,23 @@
   ≠ team-leadership            heute: essential ESCO: -         
   ≠ ux-design                  heute: optional  ESCO: -         
 
-## Risk & Decision Analyst  ->  financial risk analyst  [exact]  Übereinstimmung 1/9
+## Risk & Decision Analyst  ->  financial risk manager  [close]  Übereinstimmung 2/11
+  ≠ business-development       heute: -         ESCO: essential strive for company growth
+  ≠ context-analysis           heute: -         ESCO: essential analyse external factors of companies; analyse internal factors of companies
   ≠ critical-thinking          heute: essential ESCO: -         
-  ≠ data-analysis              heute: essential ESCO: optional  perform data analysis; apply statistical analysis techniques; inspect data
-  ≠ decision-making            heute: essential ESCO: -         
-  ≠ financial-modelling        heute: optional  ESCO: essential financial forecasting
+  ≠ data-analysis              heute: essential ESCO: optional  perform data analysis; apply statistical analysis techniques
+    decision-making            heute: essential ESCO: essential make strategic business decisions
+  ≠ financial-modelling        heute: optional  ESCO: essential financial forecasting; create a financial plan
   ≠ human-behaviour            heute: optional  ESCO: -         
   ≠ negotiating                heute: -         ESCO: optional  negotiate sales contracts
   ≠ presenting                 heute: optional  ESCO: -         
   ≠ problem-solving            heute: -         ESCO: optional  create solutions to problems
-    risk-analysis              heute: essential ESCO: essential assessment of risks and threats; risk management; analyse financial risk; advise on risk management
+    risk-analysis              heute: essential ESCO: essential assessment of risks and threats; risk management; analyse financial risk; assess risk factors; advise on risk management
 
-## Sustainable Supply Chain Manager  ->  supply chain manager  [exact]  Übereinstimmung 2/19
+## Sustainable Supply Chain Manager  ->  supply chain manager  [exact]  Übereinstimmung 2/20
   ≠ business-development       heute: -         ESCO: essential strive for company growth
   ≠ change-management          heute: -         ESCO: optional  apply change management
-  ≠ circular-economy           heute: essential ESCO: optional  promote sustainable management
+  ≠ circular-economy           heute: essential ESCO: optional  advise on sustainable management policies
   ≠ context-analysis           heute: optional  ESCO: -         
   ≠ data-analysis              heute: -         ESCO: optional  statistics
   ≠ erp-systems                heute: -         ESCO: optional  manage standard enterprise resource planning system; transportation software related to an ERP system
@@ -89,6 +94,7 @@
   ≠ negotiating                heute: -         ESCO: optional  negotiate sales contracts; negotiate supplier arrangements; negotiate buying conditions
     operations-planning        heute: optional  ESCO: optional  forecast products' demand; plan future capacity requirements; assist in planning production scheduling; perform resource planning; forecast production quantities; forecast sales over periods of time
   ≠ problem-solving            heute: optional  ESCO: -         
+  ≠ product-management         heute: -         ESCO: essential product life-cycle
   ≠ project-management         heute: -         ESCO: optional  perform project management; project management
   ≠ responsible-innovation     heute: -         ESCO: essential corporate social responsibility
   ≠ risk-analysis              heute: -         ESCO: optional  risk management; advise on risk management
@@ -119,7 +125,7 @@
     strategic-thinking         heute: essential ESCO: essential implement strategic planning
   ≠ team-leadership            heute: -         ESCO: optional  manage staff
 
-## CSR & Responsible Innovation Manager  ->  corporate social responsibility manager  [exact]  Übereinstimmung 1/12
+## CSR & Responsible Innovation Manager  ->  corporate social responsibility manager  [exact]  Übereinstimmung 1/13
   ≠ academic-writing           heute: optional  ESCO: -         
   ≠ business-it-alignment      heute: -         ESCO: essential analyse business requirements
   ≠ business-models            heute: optional  ESCO: -         
@@ -128,7 +134,8 @@
   ≠ critical-thinking          heute: optional  ESCO: -         
   ≠ presenting                 heute: optional  ESCO: -         
   ≠ project-management         heute: -         ESCO: optional  project management
-    responsible-innovation     heute: essential ESCO: essential corporate social responsibility; monitor social impact; advise on social responsibility and sustainability matters
+  ≠ qualitative-research       heute: -         ESCO: essential conduct qualitative research
+    responsible-innovation     heute: essential ESCO: essential corporate social responsibility; monitor social impact; advise on corporate social responsibility
   ≠ risk-analysis              heute: -         ESCO: optional  advise on risk management
   ≠ stakeholder-management     heute: essential ESCO: -         
   ≠ strategic-thinking         heute: -         ESCO: essential strategic planning; develop company strategies
@@ -150,14 +157,14 @@
     strategic-thinking         heute: essential ESCO: essential business strategy concepts
   ≠ supplier-management        heute: -         ESCO: optional  outsourcing strategy
 
-## Digital Transformation Manager  ->  ICT business analysis manager  [close]  Übereinstimmung 2/16
+## Digital Transformation Manager  ->  ICT business analysis manager  [close]  Übereinstimmung 3/16
   ≠ ai-solutions               heute: optional  ESCO: -         
   ≠ business-it-alignment      heute: optional  ESCO: essential analyse business requirements
     change-management          heute: optional  ESCO: optional  apply change management
   ≠ cloud-architecture         heute: optional  ESCO: -         
   ≠ customer-needs             heute: optional  ESCO: -         
   ≠ decision-making            heute: -         ESCO: essential make strategic business decisions
-  ≠ digital-transformation     heute: essential ESCO: -         
+    digital-transformation     heute: essential ESCO: essential define technology strategy
   ≠ enterprise-architecture    heute: optional  ESCO: -         
   ≠ low-code-development       heute: essential ESCO: -         
   ≠ problem-solving            heute: -         ESCO: essential propose ICT solutions to business problems
@@ -168,12 +175,13 @@
   ≠ stakeholder-management     heute: optional  ESCO: -         
   ≠ strategic-thinking         heute: -         ESCO: essential implement strategic planning
 
-## Research Associate (Digital Business)  ->  university research assistant  [exact]  Übereinstimmung 3/7
-    academic-writing           heute: essential ESCO: essential write scientific papers; write research proposals
+## Research Associate (Digital Business)  ->  university research assistant  [exact]  Übereinstimmung 3/8
+    academic-writing           heute: essential ESCO: essential write scientific publications; write research proposals; publish academic research
   ≠ critical-thinking          heute: optional  ESCO: -         
     data-analysis              heute: optional  ESCO: optional  apply statistical analysis techniques; statistics
   ≠ digital-transformation     heute: optional  ESCO: -         
   ≠ presenting                 heute: optional  ESCO: -         
+  ≠ project-management         heute: -         ESCO: essential perform project management
   ≠ qualitative-research       heute: essential ESCO: optional  conduct qualitative research
     research-design            heute: essential ESCO: essential scientific research methodology; apply scientific methods; conduct scholarly research
 
@@ -220,7 +228,7 @@
     presenting                 heute: optional  ESCO: optional  report analysis results
 
 ## Supply Chain Planner  ->  logistics analyst  [exact]  Übereinstimmung 2/9
-  ≠ critical-thinking          heute: -         ESCO: optional  think analytically
+  ≠ change-management          heute: -         ESCO: essential apply change management
     data-analysis              heute: optional  ESCO: optional  perform data analysis
   ≠ decision-making            heute: optional  ESCO: -         
   ≠ erp-systems                heute: essential ESCO: -         
@@ -231,10 +239,10 @@
     supply-chain-management    heute: essential ESCO: essential supply chain management; analyse supply chain strategies; analyse supply chain trends
 
 ## UX Designer  ->  user experience analyst + user interface designer  [exact]  Übereinstimmung 3/19
-  ≠ agile-project-management   heute: -         ESCO: optional  Agile project management; Agile development; Lean project management
+  ≠ agile-project-management   heute: -         ESCO: optional  Agile project management; Agile development; lean project management
   ≠ business-it-alignment      heute: -         ESCO: essential analyse business requirements
   ≠ customer-needs             heute: optional  ESCO: essential measure customer feedback
-  ≠ design-thinking            heute: optional  ESCO: essential utilise methodologies for user centered design; develop creative ideas
+  ≠ design-thinking            heute: optional  ESCO: essential use methodologies for user-centered design; develop creative ideas
   ≠ digital-analytics          heute: -         ESCO: optional  web analytics; perform online data analysis
   ≠ erp-systems                heute: -         ESCO: optional  SAP R3
   ≠ experimentation            heute: optional  ESCO: -         

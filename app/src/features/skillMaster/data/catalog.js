@@ -4,7 +4,7 @@
  * Skill keys are the readable `escoUri` values used in the semester skill files.
  * Labels follow the terminology of the HSG course fact sheets. `esco` marks
  * whether the skill is "ESCO-konzipiert" (URI + German ESCO label of the matching
- * ESCO v1.2 concept) or has "Kein eindeutiges ESCO-Konzept" (nearest concept, if any).
+ * ESCO v1.2.1 concept) or has "Kein eindeutiges ESCO-Konzept" (nearest concept, if any).
  * `aiAutomation` is the share (0–100) of the skill that AI can automate today;
  * it is maintained here per skill, not re-estimated on every extraction run.
  */
@@ -52,7 +52,7 @@ export const SKILLS = {
   "business-models": {
     label: "Business Model Innovation",
     aiAutomation: 40,
-    esco: { note: "ESCO-konzipiert", uri: "http://data.europa.eu/esco/skill/3c1cbc5e-2220-4f45-bcc8-3d52c8c9cae0", label: "Geschäftsmodell" },
+    esco: { note: "ESCO-konzipiert", uri: "http://data.europa.eu/esco/skill/3c1cbc5e-2220-4f45-bcc8-3d52c8c9cae0", label: "Geschäftsmodelle analysieren" },
   },
   prototyping: {
     label: "Prototyping",
@@ -152,12 +152,12 @@ export const SKILLS = {
   "stakeholder-management": {
     label: "Stakeholder-Management",
     aiAutomation: 20,
-    esco: { note: "ESCO-konzipiert", uri: "http://data.europa.eu/esco/skill/999286f1-22d9-4950-9422-89bd45265a5f", label: "Verbindung zu Interessengruppen aufrechterhalten" },
+    esco: { note: "ESCO-konzipiert", uri: "http://data.europa.eu/esco/skill/1af2db15-2af9-44dd-9639-bf1fc69d4c34", label: "Beziehungen mit Interessenträgern aufrechterhalten" },
   },
   "academic-writing": {
     label: "Wissenschaftliches Schreiben",
     aiAutomation: 60,
-    esco: { note: "ESCO-konzipiert", uri: "http://data.europa.eu/esco/skill/c3c2420c-ce9a-4371-8eed-1db479c3a562", label: "wissenschaftliche Arbeiten schreiben" },
+    esco: { note: "ESCO-konzipiert", uri: "http://data.europa.eu/esco/skill/c3c2420c-ce9a-4371-8eed-1db479c3a562", label: "wissenschaftliche Veröffentlichungen verfassen" },
   },
   "business-development": {
     label: "Business Development",
@@ -267,7 +267,7 @@ export const SKILLS = {
   "requirements-engineering": {
     label: "Requirements Engineering",
     aiAutomation: 45,
-    esco: { note: "ESCO-konzipiert", uri: "http://data.europa.eu/esco/skill/d9e5349e-8791-49c2-8ba4-839fdd1606c2", label: "technische Anforderungen definieren" },
+    esco: { note: "ESCO-konzipiert", uri: "http://data.europa.eu/esco/skill/d9e5349e-8791-49c2-8ba4-839fdd1606c2", label: "Technische Anforderungen definieren" },
   },
   "risk-analysis": {
     label: "Risikoanalyse",
@@ -310,6 +310,7 @@ export const ROLES = [
       "financial-modelling",
       "product-management",
       "qualitative-research",
+      "academic-writing",
       "research-design",
       "venture-financing",
       "risk-analysis",
@@ -333,6 +334,7 @@ export const ROLES = [
       "stakeholder-management",
       "business-development",
       "business-it-alignment",
+      "change-management",
       "process-management",
     ],
     optional: [
@@ -354,6 +356,7 @@ export const ROLES = [
       "critical-thinking",
       "market-research",
       "product-management",
+      "digital-transformation",
       "business-it-alignment",
       "requirements-engineering",
       "risk-analysis",
@@ -375,12 +378,15 @@ export const ROLES = [
     esco: {
       note: "ESCO-konzipiert",
       occupations: [
-        { uri: "http://data.europa.eu/esco/occupation/7a6ca615-a2bc-499d-8288-d186ce2594ea", code: "2413.1.1", label: "Financial Risk Analyst/Financial Risk Analystin" },
+        { uri: "http://data.europa.eu/esco/occupation/7a6ca615-a2bc-499d-8288-d186ce2594ea", code: "2412.5", label: "Finanzrisikomanager/Finanzrisikomanagerin" },
       ],
     },
     essential: [
       "critical-thinking",
+      "decision-making",
+      "context-analysis",
       "financial-modelling",
+      "business-development",
       "risk-analysis",
     ],
     optional: [
@@ -395,11 +401,12 @@ export const ROLES = [
     esco: {
       note: "ESCO-konzipiert",
       occupations: [
-        { uri: "http://data.europa.eu/esco/occupation/aacc3918-b5d3-484b-9480-5d29aa550d74", code: "1324.3.4", label: "Supply-Chain-Manager/Supply-Chain-Managerin" },
+        { uri: "http://data.europa.eu/esco/occupation/aacc3918-b5d3-484b-9480-5d29aa550d74", code: "1324.8", label: "Supply-Chain-Manager/Supply-Chain-Managerin" },
       ],
     },
     essential: [
       "critical-thinking",
+      "product-management",
       "supplier-management",
       "supply-chain-management",
       "responsible-innovation",
@@ -472,6 +479,7 @@ export const ROLES = [
       "critical-thinking",
       "circular-economy",
       "strategic-thinking",
+      "qualitative-research",
       "responsible-innovation",
       "business-it-alignment",
     ],
@@ -512,7 +520,7 @@ export const ROLES = [
     esco: {
       note: "ESCO-konzipiert",
       occupations: [
-        { uri: "http://data.europa.eu/esco/occupation/4b3201cb-ffc5-4f61-9fc3-5c0f0038fa5f", code: "2511.7", label: "Leiter Businessanalyse (IKT)/Leiterin Businessanalyse (IKT)" },
+        { uri: "http://data.europa.eu/esco/occupation/4b3201cb-ffc5-4f61-9fc3-5c0f0038fa5f", code: "2511.8", label: "Leiter Businessanalyse (IKT)/Leiterin Businessanalyse (IKT)" },
       ],
     },
     essential: [
@@ -521,6 +529,7 @@ export const ROLES = [
       "problem-solving",
       "strategic-thinking",
       "project-management",
+      "digital-transformation",
       "business-it-alignment",
       "process-management",
       "requirements-engineering",
@@ -540,6 +549,7 @@ export const ROLES = [
     },
     essential: [
       "critical-thinking",
+      "project-management",
       "academic-writing",
       "research-design",
     ],
@@ -554,7 +564,7 @@ export const ROLES = [
     esco: {
       note: "ESCO-konzipiert",
       occupations: [
-        { uri: "http://data.europa.eu/esco/occupation/fe0fa514-b48d-4a53-9757-a283c0baacf0", code: "2511.8", label: "IT-Business-Analyst" },
+        { uri: "http://data.europa.eu/esco/occupation/fe0fa514-b48d-4a53-9757-a283c0baacf0", code: "2511.9", label: "IT-Business-Analyst" },
       ],
     },
     essential: [
@@ -603,7 +613,7 @@ export const ROLES = [
     esco: {
       note: "ESCO-konzipiert",
       occupations: [
-        { uri: "http://data.europa.eu/esco/occupation/d3edb8f8-3a06-47a0-8fb9-9b212c006aa2", code: "2511.2", label: "Datenanalytiker/Datenanalytikerin" },
+        { uri: "http://data.europa.eu/esco/occupation/d3edb8f8-3a06-47a0-8fb9-9b212c006aa2", code: "2511.3", label: "Datenanalytiker/Datenanalytikerin" },
       ],
     },
     essential: [
@@ -623,12 +633,13 @@ export const ROLES = [
     esco: {
       note: "ESCO-konzipiert",
       occupations: [
-        { uri: "http://data.europa.eu/esco/occupation/51cd3a7a-eae6-4dc6-9f24-179d7ec6d230", code: "2141.6", label: "Logistik-Analyst/Logistik-Analystin" },
+        { uri: "http://data.europa.eu/esco/occupation/51cd3a7a-eae6-4dc6-9f24-179d7ec6d230", code: "2421.5", label: "Logistik-Analyst/Logistik-Analystin" },
       ],
     },
     essential: [
       "critical-thinking",
       "supply-chain-management",
+      "change-management",
     ],
     optional: [
       "data-analysis",
@@ -641,7 +652,7 @@ export const ROLES = [
     esco: {
       note: "ESCO-konzipiert",
       occupations: [
-        { uri: "http://data.europa.eu/esco/occupation/faed411a-f920-4100-86a8-b877928b429c", code: "2511.18", label: "User Experience Analyst" },
+        { uri: "http://data.europa.eu/esco/occupation/faed411a-f920-4100-86a8-b877928b429c", code: "2511.19", label: "User Experience Analyst" },
         { uri: "http://data.europa.eu/esco/occupation/96e20037-0a25-4bf6-a25e-808d1605d890", code: "2513.3", label: "Multimedia-Designer/Multimedia-Designerin" },
       ],
     },

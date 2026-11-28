@@ -1,13 +1,18 @@
 {
   "id": "dbdc9f7b-31c6-4f21-a9c5-48253bb69c08",
   "uri": "http://data.europa.eu/esco/occupation/dbdc9f7b-31c6-4f21-a9c5-48253bb69c08",
+  "escoVersion": "v1.2.1",
   "title": "purchase planner",
   "de": "Einkaufsdisponent/Einkaufsdisponentin",
   "code": "3323.2.3",
   "description": "Purchase planners organise the continuous supply with goods out of existing contracts.",
   "essential": [
     {
-      "title": "apply procurement",
+      "title": "track price trends",
+      "uri": "http://data.europa.eu/esco/skill/31eecea5-c1ef-4e5c-96a9-808ff4e43813"
+    },
+    {
+      "title": "perform procurement processes",
       "uri": "http://data.europa.eu/esco/skill/9e9a4209-c7cf-4f6e-973e-dc2ffadccc74"
     },
     {
@@ -15,122 +20,174 @@
       "uri": "http://data.europa.eu/esco/skill/04cda8e8-e06b-4c91-bbb5-27414dc1cf14"
     },
     {
-      "title": "international import export regulations",
-      "uri": "http://data.europa.eu/esco/skill/c4118654-695f-44bc-b9d3-1b26f3a955f8"
+      "title": "supply chain management",
+      "uri": "http://data.europa.eu/esco/skill/f929c89e-c363-4132-a918-e021d57b307c"
     },
     {
-      "title": "assess supplier risks",
-      "uri": "http://data.europa.eu/esco/skill/96ec2d53-4f41-4172-8ef2-70742c4bb540"
-    },
-    {
-      "title": "perform multiple tasks at the same time",
-      "uri": "http://data.europa.eu/esco/skill/0b144726-21c2-46ed-8d13-c03d27f61604"
-    },
-    {
-      "title": "identify suppliers",
-      "uri": "http://data.europa.eu/esco/skill/11747665-0e98-4f27-bd0d-536862cd5746"
-    },
-    {
-      "title": "visit suppliers",
-      "uri": "http://data.europa.eu/esco/skill/2c02fb07-de47-46d3-8a99-b916137951ef"
-    },
-    {
-      "title": "maintain relationship with suppliers",
-      "uri": "http://data.europa.eu/esco/skill/3cd35f5d-ce6d-4f14-9a09-53d7a28d834c"
-    },
-    {
-      "title": "ensure compliance with purchasing and contracting regulations",
-      "uri": "http://data.europa.eu/esco/skill/a6ae7a34-5a5c-48dd-9b82-8beccca63e3c"
+      "title": "have computer literacy",
+      "uri": "http://data.europa.eu/esco/skill/d15ce60f-ddab-41ce-ba56-398451b77b60"
     },
     {
       "title": "transportation methods",
       "uri": "http://data.europa.eu/esco/skill/73de691d-d112-444b-a99f-606888fa9414"
     },
     {
-      "title": "apply numeracy skills",
-      "uri": "http://data.europa.eu/esco/skill/5dd01a1e-7ba0-4b7f-a76c-ed811c12bfde"
+      "title": "ensure compliance with purchasing and contracting regulations",
+      "uri": "http://data.europa.eu/esco/skill/a6ae7a34-5a5c-48dd-9b82-8beccca63e3c"
     },
     {
-      "title": "perform market research",
-      "uri": "http://data.europa.eu/esco/skill/fe39d4db-4cb5-4299-bb9f-896c8fd6ab13"
+      "title": "perform multiple tasks at the same time",
+      "uri": "http://data.europa.eu/esco/skill/0b144726-21c2-46ed-8d13-c03d27f61604"
     },
     {
-      "title": "prepare purchasing reportings",
-      "uri": "http://data.europa.eu/esco/skill/bf987b9a-64f3-44b7-98f1-a60e4585b69b"
+      "title": "maintain relationship with suppliers",
+      "uri": "http://data.europa.eu/esco/skill/3cd35f5d-ce6d-4f14-9a09-53d7a28d834c"
     },
     {
       "title": "identify new business opportunities",
       "uri": "http://data.europa.eu/esco/skill/d207a30b-2f80-4138-9b77-f88d549b8768"
     },
     {
-      "title": "manage purchasing cycle",
-      "uri": "http://data.europa.eu/esco/skill/c7d64df4-7af3-4269-add6-97833bd5448e"
+      "title": "assess supplier risks",
+      "uri": "http://data.europa.eu/esco/skill/96ec2d53-4f41-4172-8ef2-70742c4bb540"
+    },
+    {
+      "title": "visit suppliers",
+      "uri": "http://data.europa.eu/esco/skill/2c02fb07-de47-46d3-8a99-b916137951ef"
     },
     {
       "title": "negotiate buying conditions",
       "uri": "http://data.europa.eu/esco/skill/fde186df-c9c4-49f5-b2a5-d66adc7c43a5"
     },
     {
-      "title": "track price trends",
-      "uri": "http://data.europa.eu/esco/skill/31eecea5-c1ef-4e5c-96a9-808ff4e43813"
+      "title": "international import export regulations",
+      "uri": "http://data.europa.eu/esco/skill/c4118654-695f-44bc-b9d3-1b26f3a955f8"
     },
     {
-      "title": "supply chain management",
-      "uri": "http://data.europa.eu/esco/skill/f929c89e-c363-4132-a918-e021d57b307c"
+      "title": "prepare purchasing reportings",
+      "uri": "http://data.europa.eu/esco/skill/bf987b9a-64f3-44b7-98f1-a60e4585b69b"
+    },
+    {
+      "title": "identify suppliers",
+      "uri": "http://data.europa.eu/esco/skill/11747665-0e98-4f27-bd0d-536862cd5746"
     },
     {
       "title": "export control principles",
       "uri": "http://data.europa.eu/esco/skill/66dd1398-6be6-4a0d-a0d0-4a8b3941963a"
     },
     {
-      "title": "have computer literacy",
-      "uri": "http://data.europa.eu/esco/skill/d15ce60f-ddab-41ce-ba56-398451b77b60"
+      "title": "perform market research",
+      "uri": "http://data.europa.eu/esco/skill/fe39d4db-4cb5-4299-bb9f-896c8fd6ab13"
+    },
+    {
+      "title": "apply numeracy skills",
+      "uri": "http://data.europa.eu/esco/skill/5dd01a1e-7ba0-4b7f-a76c-ed811c12bfde"
+    },
+    {
+      "title": "manage purchasing cycle",
+      "uri": "http://data.europa.eu/esco/skill/c7d64df4-7af3-4269-add6-97833bd5448e"
     }
   ],
   "optional": [
     {
-      "title": "create solutions to problems",
-      "uri": "http://data.europa.eu/esco/skill/03b9b491-fc9b-4868-914a-bf7cd47b5041"
+      "title": "check shipments",
+      "uri": "http://data.europa.eu/esco/skill/0b3ee7c8-dc29-48de-a54b-2c91560161a4"
     },
     {
       "title": "manufacturer's recommended price",
       "uri": "http://data.europa.eu/esco/skill/8c2674cc-685e-4e86-94ee-c23dd84a0783"
     },
     {
-      "title": "analyse logistic changes",
-      "uri": "http://data.europa.eu/esco/skill/5d26851b-270a-4fbe-abeb-2bfd6eba3e2d"
+      "title": "manage procurement planning",
+      "uri": "http://data.europa.eu/esco/skill/a9dc9e40-14a6-4899-93ec-29d5c79c2ebd"
     },
     {
-      "title": "show diplomacy",
-      "uri": "http://data.europa.eu/esco/skill/ece25f2f-e91a-4186-a221-caa715195fd7"
-    },
-    {
-      "title": "carry out statistical forecasts",
-      "uri": "http://data.europa.eu/esco/skill/be727774-46d7-43d7-aee9-1a51b5cd8c71"
-    },
-    {
-      "title": "report accounts of the professional activity",
-      "uri": "http://data.europa.eu/esco/skill/bf9879fa-f1fc-4f17-8dcb-ece29ea61682"
-    },
-    {
-      "title": "communicate with customers",
-      "uri": "http://data.europa.eu/esco/skill/0da516ee-e70e-4384-be13-f5ff80be8127"
-    },
-    {
-      "title": "check shipments",
-      "uri": "http://data.europa.eu/esco/skill/0b3ee7c8-dc29-48de-a54b-2c91560161a4"
-    },
-    {
-      "title": "manage standard enterprise resource planning system",
-      "uri": "http://data.europa.eu/esco/skill/f0393af3-bcd9-41af-a36e-0cfb83b60081"
+      "title": "implement procurement of innovation",
+      "uri": "http://data.europa.eu/esco/skill/9bbe0d37-822c-4096-8b56-8729e5783b4b"
     },
     {
       "title": "negotiate sales contracts",
       "uri": "http://data.europa.eu/esco/skill/71152876-b629-4a99-b9ea-0f25a0d07e4e"
     },
     {
+      "title": "use e-procurement",
+      "uri": "http://data.europa.eu/esco/skill/bc067d2e-e151-408f-8e34-24effd2b7fd6"
+    },
+    {
+      "title": "design indicators for food waste reduction",
+      "uri": "http://data.europa.eu/esco/skill/3936cc7d-d045-4eb0-b951-b862a072c0a2"
+    },
+    {
+      "title": "assess procurement needs",
+      "uri": "http://data.europa.eu/esco/skill/6dd4ce8c-1813-429d-9f06-3382c4833ca3"
+    },
+    {
+      "title": "conduct research on food waste prevention",
+      "uri": "http://data.europa.eu/esco/skill/bbfb0e36-807c-492f-bed2-267224ba7bc7"
+    },
+    {
+      "title": "procurement lifecycle",
+      "uri": "http://data.europa.eu/esco/skill/3bc08c26-2f98-4730-bbb6-ec4a8566e3cf"
+    },
+    {
       "title": "analyse consumer buying trends",
       "uri": "http://data.europa.eu/esco/skill/750caee5-12a0-46ba-b8aa-1e56370deaf9"
+    },
+    {
+      "title": "carry out statistical forecasts",
+      "uri": "http://data.europa.eu/esco/skill/be727774-46d7-43d7-aee9-1a51b5cd8c71"
+    },
+    {
+      "title": "manage standard enterprise resource planning system",
+      "uri": "http://data.europa.eu/esco/skill/f0393af3-bcd9-41af-a36e-0cfb83b60081"
+    },
+    {
+      "title": "communicate with customers",
+      "uri": "http://data.europa.eu/esco/skill/0da516ee-e70e-4384-be13-f5ff80be8127"
+    },
+    {
+      "title": "implement sustainable procurement",
+      "uri": "http://data.europa.eu/esco/skill/6962058d-9808-4820-a6bc-d7cabce60cde"
+    },
+    {
+      "title": "international business",
+      "uri": "http://data.europa.eu/esco/skill/77931759-69af-4637-8b26-c8376f9240e2"
+    },
+    {
+      "title": "procurement legislation",
+      "uri": "http://data.europa.eu/esco/skill/9b862976-aa05-4bde-8ed6-8f39790edd0f"
+    },
+    {
+      "title": "show diplomacy",
+      "uri": "http://data.europa.eu/esco/skill/ece25f2f-e91a-4186-a221-caa715195fd7"
+    },
+    {
+      "title": "develop food waste reduction strategies",
+      "uri": "http://data.europa.eu/esco/skill/dff0087d-25e4-40bf-979e-32fdf2445438"
+    },
+    {
+      "title": "plan schedule",
+      "uri": "http://data.europa.eu/esco/skill/c73ea1b8-e121-4f91-b8f0-dee4ee28d6ec"
+    },
+    {
+      "title": "analyse logistic changes",
+      "uri": "http://data.europa.eu/esco/skill/5d26851b-270a-4fbe-abeb-2bfd6eba3e2d"
+    },
+    {
+      "title": "perform procurement market analysis",
+      "uri": "http://data.europa.eu/esco/skill/6c97d04d-7239-4dc7-90ef-3e812ba2b124"
+    },
+    {
+      "title": "category specific expertise",
+      "uri": "http://data.europa.eu/esco/skill/d9a9cb71-a62e-4800-a518-cfb61f8b15cd"
+    },
+    {
+      "title": "create solutions to problems",
+      "uri": "http://data.europa.eu/esco/skill/03b9b491-fc9b-4868-914a-bf7cd47b5041"
+    },
+    {
+      "title": "report accounts of the professional activity",
+      "uri": "http://data.europa.eu/esco/skill/bf9879fa-f1fc-4f17-8dcb-ece29ea61682"
     }
   ]
 }

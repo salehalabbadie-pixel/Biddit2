@@ -2,8 +2,14 @@
 
 Generates `app/src/features/skillMaster/data/catalog.js` (skills and target roles)
 from the ESCO classification. Runs **by hand**; nothing in the app calls it.
-The data under `data/` is a snapshot of the ESCO API from **2026-11-08**, so the
-catalogue can be regenerated without network access and the result can be audited.
+The data under `data/` is a snapshot of **ESCO v1.2.1**, fetched from the ESCO API on
+**2026-11-28**, so the catalogue can be regenerated without network access and the
+result can be audited. Every file in the snapshot records its `escoVersion`.
+
+**Version.** The ESCO API serves v1.0.9 unless a version is requested. Every script
+here therefore sends `selectedVersion=ESCO_VERSION` (set once in `mapping.mjs`).
+The first snapshot (2026-11-08) was fetched without it and was v1.0.9, although it
+was labelled v1.2; it was replaced on 2026-11-28 (see below).
 
 ## Method
 
@@ -32,6 +38,24 @@ catalogue can be regenerated without network access and the result can be audite
   Supply Chain Planner → Logistics Analyst, Data Translator → Data Analyst.
 - Added so that every taught skill belongs to an ESCO-based role:
   E-Business Manager, Chief Information Officer (CIO).
+## Switch to ESCO v1.2.1 (2026-11-28)
+
+- Snapshot re-fetched with `selectedVersion=v1.2.1` (30 occupations, all core concepts).
+- Mapping titles brought to v1.2.1: renamed concepts take their new title
+  (e.g. "write scientific papers" → "write scientific publications",
+  "business model" → "analyse business model", now fit `close`); obsolete ones were
+  replaced ("maintain relationships with stakeholders" → "manage relationships with
+  stakeholders"; "SaaS (service-oriented modelling)" → "service-oriented modelling");
+  "use logical reasoning" was dropped and "evaluate information" became "critically
+  evaluate information and its sources". `check-titles.mjs` confirms that every
+  mapped title exists in v1.2.1.
+- Financial Risk Analyst: v1.2.1 calls the same ESCO concept "financial risk manager"
+  (2412.5) and has no analyst occupation; the role keeps its label, fit now `close`.
+- Effect on the catalogue: 11 skills became essential or optional in a role, none
+  was dropped (197 → 208 role levels). Several ISCO codes changed (notes in `ROLE_MAP`).
+
+## Further project decisions
+
 - ESCO qualifications were not used: the ESCO API has no qualification type;
   ESCO publishes qualifications only through Europass (national databases).
 
@@ -41,12 +65,13 @@ catalogue can be regenerated without network access and the result can be audite
 | ---- | ---------- |
 | `mapping.mjs` | the mapping tables and decisions above (the part to review) |
 | `search.mjs` | searches ESCO occupations or skills by text |
+| `check-titles.mjs` | checks that every mapped title exists in `ESCO_VERSION` (network) |
 | `fetch-occ.mjs` | downloads occupation profiles into `data/occupations/` |
 | `reuse.mjs` | fetches URI, German label and reuse level of every core concept → `data/core-skills.json` |
 | `compare.mjs` | compares a catalogue's roles with the ESCO-derived levels |
 | `generate-catalog.mjs` | writes `catalog.js` |
 | `data/catalog-pre-esco.js` | the expert-defined catalogue before the ESCO review (generator input) |
-| `data/comparison-pre-esco.*` | comparison of that catalogue with ESCO (39 of 244 levels agreed) |
+| `data/comparison-pre-esco.*` | comparison of that catalogue with ESCO (against v1.2.1: 39 of 239 levels agreed) |
 
 ## Usage (from `app/`)
 
@@ -55,7 +80,8 @@ catalogue can be regenerated without network access and the result can be audite
 node scripts/esco/search.mjs occupation 5 "supply chain manager"
 node scripts/esco/search.mjs skill 5 "design thinking"
 
-# refresh the snapshot after changing ROLE_MAP / SKILL_MAP (network)
+# refresh the snapshot after changing ROLE_MAP / SKILL_MAP or ESCO_VERSION (network)
+node scripts/esco/check-titles.mjs
 node scripts/esco/fetch-occ.mjs scripts/esco/data/occupations <occupation-uuid> ...
 node scripts/esco/reuse.mjs scripts/esco/data/occupations scripts/esco/data/core-skills.json
 

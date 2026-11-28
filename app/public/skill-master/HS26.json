@@ -2,7 +2,7 @@
   "schemaVersion": "1.0",
   "semester": "HS26",
   "generatedAt": "2026-11-07",
-  "escoVersion": "v1.2",
+  "escoVersion": "v1.2.1",
   "note": "Skills aus den Veranstaltungs- und Prüfungsmerkblättern HS26 extrahiert (Status 'extracted', noch nicht bestätigt). Doppelt geführte Kurse (7,019|8,023, 7,021|8,005, 7,033|8,035, 9,001|8,000) stehen unter beiden Nummern mit identischen Skills.",
   "courses": [
     {

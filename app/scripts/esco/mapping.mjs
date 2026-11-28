@@ -1,4 +1,9 @@
-// Catalog skill -> ESCO v1.2 skill concepts.
+// ESCO version used by every script here. The API serves an older version
+// (v1.0.9) unless `selectedVersion` is sent, so it is always sent.
+export const ESCO_VERSION = "v1.2.1";
+
+// Catalog skill -> ESCO v1.2.1 skill concepts. Titles are the English ESCO titles of
+// that version (profiles are matched by title, so a renamed concept must be renamed here).
 // `core` is the closest single ESCO concept (its URI becomes the skill's ESCO reference),
 // `fit` rates how well it covers our skill ("exact" | "close" | "approx" | "none").
 // `variants` are further ESCO concepts that express the same competence; they are only
@@ -10,31 +15,31 @@ export const SKILL_MAP = {
   "problem-solving": { core: ["create solutions to problems", "03b9b491-fc9b-4868-914a-bf7cd47b5041"], fit: "exact", variants: ["propose ICT solutions to business problems"] },
   presenting: { core: ["give live presentation", "c55caed2-de9e-4a25-819e-a0b0e83fba1b"], fit: "exact", variants: ["conduct public presentations", "report analysis results"] },
   "team-leadership": { core: ["lead a team", "1f1d2ff8-c4c1-45cc-9812-6a7ee84a73cb"], fit: "exact", variants: ["manage staff", "coach employees"] },
-  "critical-thinking": { core: ["address problems critically", "b9f16465-56a9-426b-a047-0f9f1f95ec92"], fit: "exact", variants: ["think analytically", "use logical reasoning", "evaluate information"] },
+  "critical-thinking": { core: ["address problems critically", "b9f16465-56a9-426b-a047-0f9f1f95ec92"], fit: "exact", variants: ["think analytically", "critically evaluate information and its sources"] },
   "customer-needs": { core: ["identify customer's needs", "68698869-c13c-4563-adc7-118b7644f45d"], fit: "exact", variants: ["identify customer requirements", "analyse data about clients", "identify ICT user needs", "measure customer feedback"] },
   negotiating: { core: ["negotiate with stakeholders", "87de6e49-ca1c-42a4-8751-5ff0b991966b"], fit: "exact", variants: ["negotiate sales contracts", "negotiate supplier arrangements", "negotiate buying conditions"] },
-  "business-models": { core: ["business model", "3c1cbc5e-2220-4f45-bcc8-3d52c8c9cae0"], fit: "exact", variants: ["develop business plans", "develop revenue generation strategies"] },
+  "business-models": { core: ["analyse business model", "3c1cbc5e-2220-4f45-bcc8-3d52c8c9cae0"], fit: "close", variants: ["develop business plans", "develop revenue generation strategies"] },
   prototyping: { core: ["design prototypes", "bacbfc27-4b5d-47de-8bfd-af5fa27562a2"], fit: "exact", variants: ["create prototype of user experience solutions", "Prototyping development"] },
   "data-analysis": { core: ["perform data analysis", "2b92a5b2-6758-4ee3-9fb4-b6387a55cc8f"], fit: "exact", variants: ["interpret current data", "apply statistical analysis techniques", "statistics", "inspect data", "analyse big data"] },
   "market-research": { core: ["perform market research", "fe39d4db-4cb5-4299-bb9f-896c8fd6ab13"], fit: "exact", variants: ["market research", "prepare market research reports", "draw conclusions from market research results", "analyse consumer buying trends"] },
   "financial-modelling": { core: ["financial forecasting", "4b2db903-cd8e-48ce-97fb-a92db4def54e"], fit: "exact", variants: ["create a financial plan", "provide support in financial calculation"] },
-  programming: { core: ["computer programming", null], fit: "exact", variants: ["web programming", "task algorithmisation"] },
+  programming: { core: ["computer programming", "21d2f96d-35f7-4e3f-9745-c533d2dd6e97"], fit: "exact", variants: ["web programming", "task algorithmisation"] },
   "product-management": { core: ["plan product management", "29fb886c-6be0-4e93-9ea1-232881f2092a"], fit: "exact", variants: ["product life-cycle", "perform product planning", "develop new products"] },
   "supplier-management": { core: ["supplier management", "fe1ec582-d63b-466c-9149-e7fc4fe93e22"], fit: "exact", variants: ["maintain relationship with suppliers", "assess supplier risks", "outsourcing strategy", "identify suppliers"] },
-  "agile-project-management": { core: ["Agile project management", "0a9acb6b-1139-4be9-b431-3a80a959f2f4"], fit: "exact", variants: ["Agile development", "Lean project management"] },
+  "agile-project-management": { core: ["Agile project management", "0a9acb6b-1139-4be9-b431-3a80a959f2f4"], fit: "exact", variants: ["Agile development", "lean project management"] },
   "supply-chain-management": { core: ["supply chain management", "f929c89e-c363-4132-a918-e021d57b307c"], fit: "exact", variants: ["supply chain principles", "analyse supply chain strategies", "analyse supply chain trends"] },
-  "circular-economy": { core: ["assess the life cycle of resources", "4e87c852-602a-4a0e-b8d8-20709ce14ac5"], fit: "approx", variants: ["promote sustainable management", "promote sustainability"] },
+  "circular-economy": { core: ["assess the life cycle of resources", "4e87c852-602a-4a0e-b8d8-20709ce14ac5"], fit: "approx", variants: ["advise on sustainable management policies", "promote sustainability"] },
   "innovation-management": { core: ["innovation processes", "2fb8480e-de3c-462b-b169-e8bbb344da68"], fit: "exact", variants: ["seek innovation in current practices", "innovate in ICT"] },
   "human-behaviour": { core: ["apply knowledge of human behaviour", "a0e23745-6ba4-45e2-9510-df6e71ed1230"], fit: "exact", variants: ["behavioural science", "cognitive psychology"] },
-  "design-thinking": { core: ["utilise methodologies for user centered design", "7364cc39-b9c0-449f-9416-57723e2fd9c4"], fit: "approx", variants: ["think creatively", "develop creative ideas"] },
+  "design-thinking": { core: ["use methodologies for user-centered design", "7364cc39-b9c0-449f-9416-57723e2fd9c4"], fit: "approx", variants: ["think creatively", "develop creative ideas"] },
   "ai-solutions": { core: ["principles of artificial intelligence", "e465a154-93f7-4973-9ce1-31659fe16dd2"], fit: "close", variants: ["utilise machine learning", "emergent technologies"] },
   "healthcare-management": { core: ["manage operations in healthcare institutions", "7d77f9d8-4f9e-4b8f-aa93-bcc1c8ac2173"], fit: "exact", variants: ["health care system", "health care legislation"] },
   "strategic-thinking": { core: ["apply strategic thinking", "6c870993-9341-438b-91c0-c7fe4f96d8f5"], fit: "exact", variants: ["strategic planning", "implement strategic planning", "develop company strategies", "business strategy concepts"] },
   "qualitative-research": { core: ["conduct qualitative research", "fa465db3-56e8-4b5d-a781-e2a313a4ed2d"], fit: "exact", variants: ["conduct research interview", "interview people", "execute ICT user research activities"] },
   "project-management": { core: ["perform project management", "cd5efa8c-e44d-4cbc-91c6-796018dbed68"], fit: "exact", variants: ["project management", "ICT project management", "manage ICT project", "project management principles"] },
-  "responsible-innovation": { core: ["corporate social responsibility", "66db424f-2abe-420d-8e5b-186607266b61"], fit: "approx", variants: ["ethics", "monitor social impact", "advise on social responsibility and sustainability matters"] },
-  "stakeholder-management": { core: ["maintain relationships with stakeholders", "999286f1-22d9-4950-9422-89bd45265a5f"], fit: "exact", variants: ["build business relationships"] },
-  "academic-writing": { core: ["write scientific papers", "c3c2420c-ce9a-4371-8eed-1db479c3a562"], fit: "exact", variants: ["write research proposals", "publish academic research"] },
+  "responsible-innovation": { core: ["corporate social responsibility", "66db424f-2abe-420d-8e5b-186607266b61"], fit: "approx", variants: ["ethics", "monitor social impact", "advise on corporate social responsibility"] },
+  "stakeholder-management": { core: ["manage relationships with stakeholders", "1af2db15-2af9-44dd-9639-bf1fc69d4c34"], fit: "exact", variants: ["build business relationships"] },
+  "academic-writing": { core: ["write scientific publications", "c3c2420c-ce9a-4371-8eed-1db479c3a562"], fit: "exact", variants: ["write research proposals", "publish academic research"] },
   "business-development": { core: ["identify new business opportunities", "d207a30b-2f80-4138-9b77-f88d549b8768"], fit: "close", variants: ["align efforts towards business development", "strive for company growth"] },
   "aerospace-industry": { core: [null, null], fit: "none", variants: [] },
   "low-code-development": { core: ["Rapid application development", "96eb286a-58b7-45ff-a916-5578d0b79b8c"], fit: "approx", variants: ["use automatic programming"] },
@@ -43,7 +48,7 @@ export const SKILL_MAP = {
   "business-it-alignment": { core: ["business ICT systems", "ccdbd9bb-4faf-403c-a968-e8bf487f8a53"], fit: "close", variants: ["analyse business requirements", "business requirements techniques", "conduct impact evaluation of ICT processes on business"] },
   "change-management": { core: ["apply change management", "3c03ee71-4a23-448f-b79e-81fd75d27dca"], fit: "exact", variants: ["lead healthcare services changes"] },
   "process-management": { core: ["business process modelling", "98301d4a-2cc3-439d-8d7f-0b6ac76302bb"], fit: "exact", variants: ["create business process models", "analyse business processes", "business processes", "improve business processes", "Process-based management"] },
-  "cloud-architecture": { core: ["cloud technologies", "bd14968e-e409-45af-b362-3495ed7b10e0"], fit: "close", variants: ["software architecture models", "SaaS (service-oriented modelling)"] },
+  "cloud-architecture": { core: ["cloud technologies", "bd14968e-e409-45af-b362-3495ed7b10e0"], fit: "close", variants: ["software architecture models", "service-oriented modelling"] },
   entrepreneurship: { core: ["entrepreneurship", "658605f2-1c95-49f0-bd98-0af7b15ad0b0"], fit: "exact", variants: [] },
   "venture-financing": { core: ["funding methods", "3556c075-eee0-4549-b730-48ae70cb5af9"], fit: "close", variants: [] },
   "digital-analytics": { core: ["web analytics", "1605025e-a179-421f-8f35-5b07d182a6b2"], fit: "exact", variants: ["perform online data analysis"] },
@@ -60,25 +65,25 @@ export const SKILL_MAP = {
   "risk-analysis": { core: ["perform risk analysis", "1dd23dba-dd00-45ab-abf4-642902538317"], fit: "exact", variants: ["assessment of risks and threats", "risk management", "analyse financial risk", "assess risk factors", "advise on risk management"] },
 };
 
-// Catalog role -> ESCO v1.2 occupation(s). `fit` rates the match; with two occupations a
+// Catalog role -> ESCO v1.2.1 occupation(s). `fit` rates the match; with two occupations a
 // skill counts as essential if it is essential in either of them.
 export const ROLE_MAP = {
   "innovation-manager": { occ: ["73ceb2f9-18e3-4cfe-9c06-e9fb31ece440"], fit: "close", note: "research and development manager (1223.2); ESCO has no generic innovation manager" },
   "strategy-consultant": { occ: ["6a29d804-f775-446c-bec7-35fc4e28ac97"], fit: "exact", note: "business consultant (2421.2)" },
   "product-owner": { occ: ["a79170ad-0b7b-4697-864f-1748359aa10a"], fit: "close", note: "ICT product manager (1330.6); ESCO has no product owner" },
-  "risk-analyst": { occ: ["7a6ca615-a2bc-499d-8288-d186ce2594ea"], fit: "exact", note: "financial risk analyst (2413.1.1)", rename: { id: "financial-risk-analyst", label: "Financial Risk Analyst" } },
-  "sustainable-supply-chain-manager": { occ: ["aacc3918-b5d3-484b-9480-5d29aa550d74"], fit: "exact", note: "supply chain manager (1324.3.4)" },
+  "risk-analyst": { occ: ["7a6ca615-a2bc-499d-8288-d186ce2594ea"], fit: "close", note: "financial risk manager (2412.5); in v1.0.9 the same concept was financial risk analyst (2413.1.1), v1.2.1 has no analyst occupation", rename: { id: "financial-risk-analyst", label: "Financial Risk Analyst" } },
+  "sustainable-supply-chain-manager": { occ: ["aacc3918-b5d3-484b-9480-5d29aa550d74"], fit: "exact", note: "supply chain manager (1324.8)" },
   "ai-product-designer": { occ: [], fit: "none", note: "no ESCO occupation" },
   "healthcare-manager": { occ: ["4a29eab1-5f02-4723-a863-e2d5a0614dfa"], fit: "exact", note: "healthcare institution manager (1342.2)" },
   "csr-manager": { occ: ["1313aeea-63a9-4b4d-82d1-dbe00ff9ed10"], fit: "exact", note: "corporate social responsibility manager (1219.2)" },
   "business-development-manager": { occ: ["57b459d4-655c-4053-b189-3c249ce33faf"], fit: "exact", note: "ICT business development manager (2434.2)" },
-  "digital-transformation-manager": { occ: ["4b3201cb-ffc5-4f61-9fc3-5c0f0038fa5f"], fit: "close", note: "ICT business analysis manager (2511.7); ESCO has no digital transformation manager" },
+  "digital-transformation-manager": { occ: ["4b3201cb-ffc5-4f61-9fc3-5c0f0038fa5f"], fit: "close", note: "ICT business analysis manager (2511.8); ESCO has no digital transformation manager" },
   "research-associate": { occ: ["5ac65daa-0896-4193-9f0e-8b00746b78a1"], fit: "exact", note: "university research assistant (2310.1.41)" },
-  "business-analyst": { occ: ["fe0fa514-b48d-4a53-9757-a283c0baacf0"], fit: "exact", note: "ICT business analyst (2511.8)" },
+  "business-analyst": { occ: ["fe0fa514-b48d-4a53-9757-a283c0baacf0"], fit: "exact", note: "ICT business analyst (2511.9)" },
   "tech-founder": { occ: [], fit: "none", note: "ESCO has no founder/entrepreneur occupation" },
-  "data-translator": { occ: ["d3edb8f8-3a06-47a0-8fb9-9b212c006aa2"], fit: "exact", note: "data analyst (2511.2)", rename: { id: "data-analyst", label: "Data Analyst" } },
-  "supply-chain-planner": { occ: ["51cd3a7a-eae6-4dc6-9f24-179d7ec6d230"], fit: "exact", note: "logistics analyst (2141.6)", rename: { id: "logistics-analyst", label: "Logistics Analyst" } },
-  "ux-designer": { occ: ["faed411a-f920-4100-86a8-b877928b429c", "96e20037-0a25-4bf6-a25e-808d1605d890"], fit: "exact", note: "user experience analyst (2511.18) + user interface designer (2513.3)" },
+  "data-translator": { occ: ["d3edb8f8-3a06-47a0-8fb9-9b212c006aa2"], fit: "exact", note: "data analyst (2511.3)", rename: { id: "data-analyst", label: "Data Analyst" } },
+  "supply-chain-planner": { occ: ["51cd3a7a-eae6-4dc6-9f24-179d7ec6d230"], fit: "exact", note: "logistics analyst (2421.5)", rename: { id: "logistics-analyst", label: "Logistics Analyst" } },
+  "ux-designer": { occ: ["faed411a-f920-4100-86a8-b877928b429c", "96e20037-0a25-4bf6-a25e-808d1605d890"], fit: "exact", note: "user experience analyst (2511.19) + user interface designer (2513.3)" },
   "vc-analyst": { occ: ["659b0ffd-337c-4a1f-82e3-2730812279de"], fit: "exact", note: "venture capitalist (2412.11)" },
 };
 
