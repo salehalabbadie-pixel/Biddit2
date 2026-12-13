@@ -36,8 +36,9 @@ in the app calls it. Status: coding sheet and evaluation ready, coding not yet d
 
 - `PARAMS` in `codebook.mjs`: 30 h per ECTS (ECTS Users' Guide: 25–30 h; to be
   checked against the HSG regulations), 90 h to reach the Bloom cap (a full
-  3-ECTS course), unassessed skills count 0.75. Chosen so that one course cannot
-  bring a skill to the target level of a job (80) on its own.
+  3-ECTS course), unassessed skills count 0.75. One course adds at most 80 points,
+  the target for an essential skill, and only at Bloom level 6 with at least 90 h
+  and an assessment.
 - Only the pairs the extraction found are coded; coders mark missing skills in
   the comment, and they are added afterwards. A share of 0 removes the skill from
   the course (`status: "rejected"`).
